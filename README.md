@@ -1,8 +1,6 @@
 ### Hey, I'm Amshutha 👋
 
-Final-year CS undergrad at **RVITM, Bengaluru** — part engineer, part data detective, part product builder.  
-I like taking messy problems from *"let's talk to 247 real users first"* all the way to shipped AI, data, and compliance systems.
-
+CS undergrad at **RVITM, Bengaluru** (`'27`) — building across AI, data, security, and product growth.
 ---
 
 ### 🧪 What I've Been Building
