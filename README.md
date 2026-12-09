@@ -1,4 +1,4 @@
-### Hey, I'm Amshutha 👋
+### Heyyy, I'm Amshutha Ande👋
 
 CS undergrad at **RVITM, Bengaluru** (`'27`) — building across AI, data, security, and product growth.
 
