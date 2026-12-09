@@ -2,6 +2,7 @@
 
 CS undergrad at **RVITM, Bengaluru** (`'27`) — building across AI, data, security, and product growth.
 ---
+---
 
 ### 🧪 What I've Been Building
 
