@@ -17,9 +17,9 @@ CS undergrad at **RVITM, Bengaluru** (`'27`) — building across AI, data, secur
 
 ---
 
-### ⚡ Toolkit & Side Quests
+### ⚡ Toolkit
 
 - **Stack:** Python · SQL · C++ · TypeScript · BigQuery · PostgreSQL · LangGraph · PyTorch · FastAPI · React · Docker · AWS
-- **Side Quests:** Design Head @ *RVITM Cubing Association* 🧩 · Published ML Phishing Paper (*HBRP '26*) · Top 3 *Aavishkar* · Top 5 *EPOCH Security* · Led 25+ interns @ *Younity*
+
 
 📫 **Say hi:** [LinkedIn](https://www.linkedin.com/in/amshutha007a) · [Email](mailto:amshutha07@gmail.com)
